@@ -4,10 +4,9 @@ Business Case: Em residências, refeitórios e restaurantes muitas vezes há des
 
 Processo de Negócio Principal: O usuário escolherá entre as opções geladeira, armário, suplementos ou remédios para acessar um formulário para adicionar, atualizar ou remover os dados de algum produto, dependendo de quanto tempo falte para chegar a data de validade, ele recebe uma notificação. O usuário também pode retornar ao formulário para realizar pesquisar sobre os itens.
 
-Entidades: Geladeira, ármario, suplementos e remédios.
+Entidades: Cadastro de produtos, geladeira, ármario, suplementos e remédios.
 
 Casos de uso, os mesmos para todas as entidades:
-- Escolher opção de formulário;
 - CRUD;
-- Retornar às opções de formulários.
+- Visualizar formulários.
    
