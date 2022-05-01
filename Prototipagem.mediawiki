@@ -2,9 +2,14 @@ Nome/Propósito: 0 Desperdício. Organizar e salvar informações de alimentos, 
 
 Business Case: Em residências, refeitórios e restaurantes muitas vezes há desperdício por falta de informação e lembrança dos produtos em estoque. Em uma visita ao mercado, farmácia, hortifruti, etc uma pessoa realiza suas compras e guarda os produtos. Já que há produtos que a pessoa os utiliza para uma atividade única, pode acabar sobrando e ficando sem utilização, logo, estraga; como certos produtos são comprados com maiores frequências, uma pessoa retorna ao mercado para comprá-lo e acaba comprando sem querer algo que já tem em casa, portanto, o produto que estava em casa não é utilizado e acaba passando a data de validade; uma pessoa ao comprar um produto, acaba esquecendo da existência de um outro, assim, esse outro é esquecido e acaba estragando. O sistema 0 Desperdício possui como finalidade gerar uma formulário com dados do produto como nome, quantidade, data de vaidade e comentário sobre uso para que o indivíduo consiga se atentar quanto uma utilização mais regrada de seus produtos e, assim, evitar o desperdício.
 
-Processo de Negócio Principal: O usuário cadastrará um produto entre as categorias  geladeira, armário, suplementos ou remédios para adicioná-lo ao formulário da categoria fornecida, poderá atualizar ou remover os dados de algum produto, dependendo de quanto tempo falte para chegar a data de validade, ele recebe uma notificação. O usuário também pode retornar ao formulário para realizar pesquisar sobre os itens.
+Processo de Negócio Principal: O usuário cadastrará um produto entre as categorias  geladeira, armário, suplementos ou remédios para adicioná-lo ao formulário da categoria fornecida, poderá atualizar ou remover os dados de algum produto, dependendo de quanto tempo falte para chegar a data de validade, ele recebe uma notificação. O usuário também pode retornar ao formulário para pesquisar sobre os itens.
 
 Entidades: Cadastro de produtos, geladeira, armário, suplementos e remédios.
 
 Casos de uso: Cadastro de produtos: fornecer informações sobre um produto e salvá-las; geladeira/armário/suplementos/remédios: visualizar itens, atualizar dados sobre eles ou removê-los.
+
+Telas a serem desenvolvidas:
+![Tela (1) (1)](https://user-images.githubusercontent.com/78627282/166160029-59f3450c-e28f-4318-adfc-ad0745e2ebd5.png)
+![Tela (1)](https://user-images.githubusercontent.com/78627282/166160041-a1995313-f0b7-4eb4-a418-8f487770c465.png)
+
    
