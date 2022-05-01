@@ -9,7 +9,7 @@ Entidades: Cadastro de produtos, geladeira, armário, suplementos e remédios.
 Casos de uso: Cadastro de produtos: fornecer informações sobre um produto e salvá-las; geladeira/armário/suplementos/remédios: visualizar itens, atualizar dados sobre eles ou removê-los.
 
 Telas a serem desenvolvidas:
-![Tela (1) (1)](https://user-images.githubusercontent.com/78627282/166160029-59f3450c-e28f-4318-adfc-ad0745e2ebd5.png)
-![Tela (1)](https://user-images.githubusercontent.com/78627282/166160041-a1995313-f0b7-4eb4-a418-8f487770c465.png)
+![Tela (1) (2)](https://user-images.githubusercontent.com/78627282/166160100-af9204a0-6546-4ce5-995d-adda6a092645.png)
+![Tela](https://user-images.githubusercontent.com/78627282/166160110-cb16612b-8619-47b4-96b4-57c02457ab0a.png)
 
    
