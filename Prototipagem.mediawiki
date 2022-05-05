@@ -4,7 +4,7 @@ Business Case: Em residências, refeitórios e restaurantes muitas vezes há des
 
 Processo de Negócio Principal: O usuário cadastrará um produto entre as categorias  geladeira, armário, suplementos ou remédios para adicioná-lo ao formulário da categoria fornecida, poderá atualizar ou remover os dados de algum produto, dependendo de quanto tempo falte para chegar a data de validade, ele recebe uma notificação. O usuário também pode retornar ao formulário para pesquisar sobre os itens.
 
-Entidades: Cadastro de produtos, geladeira, armário, suplementos e remédios.
+Entidades: Cadastro de produtos, Produtos, Categoria de Produtos, Alertas.
 
 Casos de uso: Cadastro de produtos: fornecer informações sobre um produto e salvá-las; geladeira/armário/suplementos/remédios: visualizar itens, atualizar dados sobre eles ou removê-los.
 
