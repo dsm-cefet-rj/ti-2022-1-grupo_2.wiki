@@ -1,5 +1,5 @@
 ||**Usuário**|
-|-|-|-|
+|-|-|
 |Adicionar Produto|X|
 |Listar Produtos|X|
 |Listar Produtos por Categoria|X|
