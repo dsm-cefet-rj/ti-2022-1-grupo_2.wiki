@@ -1,3 +1,3 @@
-|------|Cliente|Admin|
-|------|----|----|
-|Ola   |CRUD|----|
+|------|Produto|Categoria|Alerta|
+|------|----|----|---|
+|Ola   |CRUD|----|---|
