@@ -2,7 +2,6 @@
 |------|----|----|---|-|
 |**Adicionar Produto**|C||||
 |**Listar Produtos**||R|||
-|**Listar Produtos por Categoria**|||R||
 |**Atualizar informações do produto**||U|||
 |**Retirar Produto**||D|||
 |**Emitir Alerta de validade**||||C|
