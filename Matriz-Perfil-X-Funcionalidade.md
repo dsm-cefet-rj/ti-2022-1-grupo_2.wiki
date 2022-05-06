@@ -1,4 +1,5 @@
 ||Usuário|Administrador|
 |-|-|-|
-||X|X|
-|Realizar Manutenção do sistema||X|
+|Criar Conta|X|X|
+|Logar no sistema|X|X|
+|Excluir Usuário||X|
