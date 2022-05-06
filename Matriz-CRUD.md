@@ -1,3 +1,5 @@
-|------|Produto|Categoria|Alerta|
+|      |Produto|Categoria|Alerta|
 |------|----|----|---|
-|Ola   |CRUD|----|---|
+|Cadastro de Produto|C|||
+|Listar Produtos|R|R||
+|Atualizar informações do produto|U|||
