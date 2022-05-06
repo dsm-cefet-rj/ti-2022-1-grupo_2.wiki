@@ -1,3 +1,3 @@
-## Grabriel: Produto e Categoria por Produto.
-## Gilmar: Alertas.
-## Arthur: Cadastro de Produtos.
+### Gabriel: Produto e Categoria por Produto.
+### Gilmar: Alertas.
+### Arthur: Cadastro de Produtos.
