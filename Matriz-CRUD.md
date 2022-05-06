@@ -3,7 +3,6 @@
 |Adicionar Produto|C||||
 |Listar Produtos||R|||
 |Listar Produtos por Categoria|||R||
-|Listar Produtos de Categoria específica|||R||
 |Atualizar informações do produto||U|||
 |Retirar Produtos||D|||
 |Emitir Alerta de validade||||C|
