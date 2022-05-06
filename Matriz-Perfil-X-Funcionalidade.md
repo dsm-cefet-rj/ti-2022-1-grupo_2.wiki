@@ -1,10 +1,10 @@
 ||Usuário|Administrador|
 |-|-|-|
-|Adicionar Produto|||
-|Listar Produtos|||
-|Listar Produtos por Categoria|||
-|Atualizar informações do produto|||
-|Retirar Produtos|||
+|Adicionar Produto|X||
+|Listar Produtos|X||
+|Listar Produtos por Categoria|X||
+|Atualizar informações do produto|X||
+|Retirar Produtos|X||
 |Emitir Alerta de validade|||
 |Listar Alertas existentes|||
-|Remover Alerta após visualização e confirmação de Usuário|||
+|Remover Alerta após visualização e confirmação de Usuário|X||
