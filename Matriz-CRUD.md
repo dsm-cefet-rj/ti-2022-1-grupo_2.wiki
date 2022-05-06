@@ -1,4 +1,4 @@
-| |Cadastro de Produto|Produto|Categoria|Alerta|
+| |Cadastro de Produto|Produto|Categoria De Produtos|Alerta|
 |------|----|----|---|-|
 |Adicionar Produto|C||||
 |Listar Produtos||R|||
