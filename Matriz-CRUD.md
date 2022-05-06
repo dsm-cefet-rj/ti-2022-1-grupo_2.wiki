@@ -2,7 +2,7 @@
 |------|----|----|---|
 |Cadastro de Produto|C|C||
 |Listar Produtos|R|||
-|Mostrar Produtos por Categoria||R||
+|Listar Produtos por Categoria||R||
 |Listar Produtos de Categoria específica||R||
 |Atualizar informações do produto|U|||
 |Retirar Produtos|D|D||
