@@ -1,4 +1,4 @@
-|Funcionalidades|Produto|Categoria|Alerta|
+| |Produto|Categoria|Alerta|
 |------|----|----|---|
 |Cadastro de Produto|C|U||
 |Listar Produtos|R|||
