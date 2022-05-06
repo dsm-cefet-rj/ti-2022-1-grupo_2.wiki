@@ -1,6 +1,6 @@
 | |Produto|Categoria|Alerta|
 |------|----|----|---|
-|Cadastro de Produto|C|U||
+|Adicionar de Produto|C|U||
 |Listar Produtos|R|||
 |Listar Produtos por Categoria||R||
 |Listar Produtos de Categoria específica||R||
