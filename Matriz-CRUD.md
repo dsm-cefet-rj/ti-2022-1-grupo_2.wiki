@@ -1,6 +1,6 @@
 |CRUD|Produto|Categoria|Alerta|
 |------|----|----|---|
-|Cadastro de Produto|C|C||
+|Cadastro de Produto|C|U||
 |Listar Produtos|R|||
 |Listar Produtos por Categoria||R||
 |Listar Produtos de Categoria específica||R||
