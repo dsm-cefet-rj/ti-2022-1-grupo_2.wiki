@@ -6,6 +6,6 @@
 |Atualizar informações do produto||U|||
 |Retirar Produtos||D|||
 |Emitir Alerta de validade||||C|
-|Listar Alerta de validade|||R|
+|Listar Alerta de validade||||R
 |Remover Alerta após visualização e confirmação de Usuário||||D|
 
