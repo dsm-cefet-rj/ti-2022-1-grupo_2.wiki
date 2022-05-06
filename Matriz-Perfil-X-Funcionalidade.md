@@ -6,5 +6,4 @@
 |Atualizar informações do produto|X||
 |Retirar Produtos|X||
 |Emitir Alerta de validade|||
-|Listar Alertas existentes|||
 |Remover Alerta após visualização e confirmação de Usuário|X||
