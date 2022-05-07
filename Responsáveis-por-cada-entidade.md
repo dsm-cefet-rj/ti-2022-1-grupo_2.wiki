@@ -1,3 +1,3 @@
-### Gabriel: Produto e Categoria por Produto.
+### Gabriel: Produto e Categorias dos Produtos.
 ### Gilmar: Alertas.
 ### Arthur: Cadastro de Produtos.
