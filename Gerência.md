@@ -16,13 +16,16 @@ O VPL é de R$ 32.260,95.
 # Índice Benefício-Custo
 
 # Custo de Aquisição de Cliente
-O CAC do projeto é de R$ 585,37, porém, a maior fonte de receita vem de propagandas pelo site.
+Somamos o total gasto em marketing para o projeto e dividimos pela quantidade final de assinantes no período de 2 anos.
+O CAC do projeto teve um resultado de R$ 585,37, porém, a maior fonte de receita vem de propagandas pelo site.
 
 # Churn Rate
-O CR médio do projeto é de 9,11%.
+Fizemos a média do CR durante um período de 2 anos. Em cada mês foi realizado uma divisão entre cancelamento de assinaturas e assinaturas totais do mês anterior.
+O CR médio do projeto alcançou um resultado de 9,11%.
 
 # Lifetime Value
-O LTV do projeto é de R$ 54,88.
+Realizamos uma divisão entre o valor de assinatura (R$ 5,00) pelo CR.
+O LTV do projeto obteve um resultado de R$ 54,88.
 
 # Benefícos
 * Evita o desperdício
