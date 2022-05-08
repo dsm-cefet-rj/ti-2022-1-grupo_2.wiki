@@ -14,6 +14,7 @@ O VPL é de R$ 32.260,95.
 No mês 14 do fluxo de caixa a receita começa a ultrapassar o custo, logo, temos o nosso Período de Retorno. 
 
 # Índice Benefício-Custo
+Para chegarmos no resultado do IBC, dividimos o investimento feito no começo do projeto e dividimos pela receita do último período, com isso, chegamos em um IBC de 1,69.
 
 # Custo de Aquisição de Cliente
 Somamos o total gasto em marketing para o projeto e dividimos pela quantidade final de assinantes no período de 2 anos.
