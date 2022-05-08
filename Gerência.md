@@ -1,7 +1,6 @@
 [Fluxo de caixa e cálculos realizados para chegarmos aos resultados abaixo.](https://docs.google.com/spreadsheets/d/1z4Lrx_KWlZVzdh8uXm4O0toZUZe0NtrYOMkSZTAg40U/edit?usp=sharing)
 
 # Valor Presente Líquido
-
 |Período (ano)|      0      |       1     |      2      |
 |-------------|-------------|-------------|-------------|
 |   Receita   |   R$ 0,00   |R$ 64.780,00 |R$ 691.810,00|
@@ -12,6 +11,7 @@
 O VPL é de R$ 32.260,95.
 
 # Período de Retorno
+No mês 14 do fluxo de caixa a receita começa a ultrapassar o custo, logo, temos o nosso Período de Retorno. 
 
 # Índice Benefício-Custo
 
@@ -28,10 +28,10 @@ Realizamos uma divisão entre o valor de assinatura (R$ 5,00) pelo CR.
 O LTV do projeto obteve um resultado de R$ 54,88.
 
 # Benefícos
-* Evita o desperdício
-* Ajuda na organização para compras de mercado
+* Evita o desperdício de comida, remédio e suplemento alimentar.
+* Ajuda na organização para compras de mercado.
 
 # Riscos
-* Baixa adesão. Geralmente, as pessoas conferem o estoque e fazem a lista manualmente pelo celular antes de irem ao mercado.
+* Baixa adesão. Geralmente, as pessoas conferem o estoque e fazem a lista manualmente pelo celular ou em um bloco de notas antes de irem ao mercado.
 * Existe apps semelhante no mercado, como: 
 [Compras e controle de validade](https://play.google.com/store/apps/details?id=com.chestersw.foodlist&hl=pt_BR&gl=US) (possui +100 mil downloads)
