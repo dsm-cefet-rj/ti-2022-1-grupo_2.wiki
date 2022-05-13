@@ -1,10 +1,7 @@
-| |**Cadastro de Produto**|**Produto**|**Categoria De Produtos**|**Alerta**|
+| |**Adicionar produto**|**Listar produto**|**Atualizar informações do produto**|**Alerta**|**Retirar produto**|**Emitir alerta de validade**|**Listar Alerta de validade**|**Remover Alerta após visualização e confirmação de Usuário**|
 |------|----|----|---|-|
-|**Adicionar Produto**|C||||
-|**Listar Produtos**||R|||
-|**Atualizar informações do produto**||U|||
-|**Retirar Produto**||D|||
-|**Emitir Alerta de validade**||||C|
-|**Listar Alerta de validade**||||R
-|**Remover Alerta após visualização e confirmação de Usuário**||||D|
+|**Produto**|C||||
+|**Tipos de produtos**||R|||
+|**Alerta**||U|||
+
 
