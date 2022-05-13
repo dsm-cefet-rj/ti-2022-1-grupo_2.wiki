@@ -1,3 +1,3 @@
-### Gabriel: Produto.
-### Gilmar: Alertas.
-### Arthur: Tipos de Produtos.
+## Gabriel: Produto.
+## Gilmar: Alertas.
+## Arthur: Tipos de Produtos.
