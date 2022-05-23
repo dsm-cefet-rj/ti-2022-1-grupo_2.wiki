@@ -1,4 +1,17 @@
 # Plano de Custos
+![image](https://user-images.githubusercontent.com/48180287/169855511-294417c5-5466-46d8-a306-4014a15b49bd.png) 
+
+![image](https://user-images.githubusercontent.com/48180287/169855621-89e0f65a-3f0d-407e-b3ab-8004be03cbe6.png)
+
+Utilizamos o valor da Equipe-Hora de Desenvolvimento para calcularmos quase todos so pacotes de trabalho. O trabalho "Testes com a Equipe" utilizamos também o valor Equipe-Hora de Gestão.
+
+![image](https://user-images.githubusercontent.com/48180287/169861316-c92fc03d-b3bf-4637-95f0-a8e46107bae2.png)
+
+![image](https://user-images.githubusercontent.com/48180287/169861413-ec66d380-54da-4ca2-9f66-4d8bf25cd072.png)
+
+Para a reserva de contingência, pegamos 5 semanas para a equipe de desenvolvimento corrigir algum erro ocasionado devido alguma eventualidade durante o projeto. A linha de base foi calculada somando os pacotes de trabalho com a reserva de contingência. Ademais, pegamos 5% (média usada no mercado) da linha de base para usarmos como valor da reserva de gerência. Com isso, com o somatório dos gastos, linha de base e reserva de gerência, chegamos no valor do orçamento do projeto "0 Desperdício".
+
+![image](https://user-images.githubusercontent.com/48180287/169855807-c36ad3a1-a90b-4b79-8b35-66ae6d6cdbd8.png)
 
 # Plano de Qualidade
 
