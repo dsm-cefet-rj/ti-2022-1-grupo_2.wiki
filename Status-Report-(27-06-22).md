@@ -9,5 +9,11 @@
 * No dia 25/06 foi recebido um áudio do líder do projeto de PSW pelo Teams explicando com mais detalhes o estado atual do projeto.
 
 # Report de Qualidade
+No plano de qualidade, nós estabelecemos 5 pilares para o projeto: ter poucos erros, seguir o tempo estipulado, documentação atualizada, ter todas as telas do projeto em pleno funcionamento e a comunicação entre front-end/back-end não apresentar nenhum problema. Ademais, como ferramente de qualidade, o projeto utilizaria o Teams e o Github. 
 
+* Ter poucos erros: O 
+* Seguir o tempo estipulado: O projeto não corre o risco de atrasar.
+* Documentação atualizada: Ainda não foi pedido a documentação.
+* Ter todas as telas do projeto em pleno funcionamento: O projeto é um SPA e está funcionando.
+* Comunicação entre front-end/back-end não apresenta nenhum problema: O front-end e back-end estão prontos, mas a comunicação entre eles ainda não funciona.
 
