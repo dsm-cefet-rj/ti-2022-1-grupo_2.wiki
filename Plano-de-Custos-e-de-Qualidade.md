@@ -28,8 +28,5 @@ O código deverá estar suficientemente claro de modo que uma equipe totalmente 
 ## Ferramentas
 * GitHub: Versionamento e controle do código.
 * Microsoft Teams: Plataforma de reuniões para acompanharmos o andamento do projeto.
-* Controle de Qualidade: Diagrama de Causa-Efeito
-
-![Diagrama em branco](https://user-images.githubusercontent.com/48180287/169700594-1c63d70c-ecb9-4c2f-800d-ceb5a9d68855.png)
 
 
