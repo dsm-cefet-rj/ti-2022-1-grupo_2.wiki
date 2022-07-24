@@ -16,7 +16,7 @@ Para a reserva de contingência, pegamos 5 semanas para a equipe de desenvolvime
 # Plano de Qualidade
 
 ## Padrões de Qualidade
-O projeto seguirá boas práticas de programação, como: uso de ponto e vírgula, mesma indentação por todo o código, bons nomes de variáveis e de funções, comentários no código e entre outras coisas. De tal forma, o código se tornará mais legível e será mais difícil dele acarretar em erros tanto em desenvolvimento quanto em produção. Ademais, faremos um acompanhamento pelo GitHub para sabermos se o projeto está com um bom padrão de qualidade.
+O código deverá estar suficientemente claro de modo que uma equipe totalmente diferente possa compreender e continuar o trabalho até então realizado. Para tal os arquivos que compõe o software precisam estar em diretórios com nomes explicativos e as funcionalidades dividas adequadamente em módulos (sejam funções, componentes, models, etc.) da mesma forma bem nomeados. Assim o código se tornará mais legível e será mais difícil o surgimento de erros tanto em desenvolvimento quanto em produção. Uma boa forma de medir a legibilidade do código é determinar quão necessários sejam comentários explicando o papel de cada parte, sendo o ideal para o projeto que o código seja capaz de falar "por si próprio" o que faz. Ademais, faremos um acompanhamento pelo GitHub para sabermos se o projeto está com um bom padrão de qualidade.
 
 ## Metas de Qualidade 
 * Ter poucos erros.
